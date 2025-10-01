@@ -2,32 +2,4 @@
 
 Интерактивный компонент поиска с функцией подсветки найденного текста и кнопкой очистки.
 
-## 🚀 Возможности
-- ✨ Мгновенный поиск по тексту
-- 🎯 Подсветка найденных совпадений
-- 🔄 Кнопка быстрой очистки
-- 📱 Адаптивный дизайн
-
-## 🛠 Технологии
-- HTML5
-- CSS3 (BEM методология)
-- JavaScript (ES6+)
-
-## 📦 Установка
-1. Склонируйте репозиторий
-2. Откройте index.html в браузере
-
-## 💻 Использование
-
-```html
-<div class="search">
-  <input class="search__input" type="text" placeholder="Поиск...">
-  <button class="search__clear" type="button" aria-label="Очистить поиск"></button>
-</div>
-```
-
-## 🤝 Разработка
-- `index.html` - разметка компонента
-- `style.css` - стили (BEM)
-- `script.js` - логика поиска
-- `normalize.css` - нормализация стилей
+<img width="736" height="526" alt="Screenshot_2025_10_01-5" src="https://github.com/user-attachments/assets/b28a1794-446e-4181-9cc9-3c4c24ccb162" />
